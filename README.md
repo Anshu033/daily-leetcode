@@ -393,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anshu033/daily-leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/Anshu033/daily-leetcode/tree/master/2109-adding-spaces-to-a-string) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Anshu033/daily-leetcode/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
+| [2256-minimum-average-difference](https://github.com/Anshu033/daily-leetcode/tree/master/2256-minimum-average-difference) |
 | [2305-fair-distribution-of-cookies](https://github.com/Anshu033/daily-leetcode/tree/master/2305-fair-distribution-of-cookies) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Anshu033/daily-leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/Anshu033/daily-leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -546,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anshu033/daily-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1732-find-the-highest-altitude](https://github.com/Anshu033/daily-leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1829-maximum-xor-for-each-query](https://github.com/Anshu033/daily-leetcode/tree/master/1829-maximum-xor-for-each-query) |
+| [2256-minimum-average-difference](https://github.com/Anshu033/daily-leetcode/tree/master/2256-minimum-average-difference) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Anshu033/daily-leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2574-left-and-right-sum-differences](https://github.com/Anshu033/daily-leetcode/tree/master/2574-left-and-right-sum-differences) |
 ## Greedy
