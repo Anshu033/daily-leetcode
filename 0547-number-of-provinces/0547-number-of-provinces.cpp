@@ -6,7 +6,7 @@ public:
         if(i==parent[i])
         return i;
         
-        return find(parent[i],parent);
+        return parent[i]= find(parent[i],parent);
     } 
     void Union(int x,int y,vector<int>&parent,vector<int>&rank)
     {
