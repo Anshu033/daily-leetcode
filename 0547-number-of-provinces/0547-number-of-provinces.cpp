@@ -1,35 +1,62 @@
 class Solution {
 public:
-
-    // JITNI ROWS HAI UTNI CITIES H 
-
-    void dfs(vector<vector<int>>&isConnected, int u ,vector<bool> &visited)
+   // We will solve by DSU
+    int find(int i,vector<int>&parent)
     {
-        if(visited[u])
-        return;
+        if(i==parent[i])
+        return i;
+        
+        return find(parent[i],parent);
+    } 
+    void Union(int x,int y,vector<int>&parent,vector<int>&rank)
+    {
+        int xp=find(x,parent);
+        int yp=find(y,parent);
 
-        visited[u]=true;
-        for(int v=0;v<isConnected.size();v++)
+        if(xp==yp)
+        return ;
+
+        if(rank[xp]>rank[yp])
         {
-            if(isConnected[u][v]==1 && !visited[v])
-            {
-                dfs(isConnected,v,visited);
-            }
+            parent[yp]=xp;
+        }
+        else if(rank[yp]>rank[xp])
+        {
+            parent[xp]=yp;
+        }
+        else
+        {
+            parent[xp]=yp;
+            rank[yp]++;
         }
     }
     int findCircleNum(vector<vector<int>>& isConnected) 
     {
-        int n = isConnected.size();
-        vector<bool>visited(n,false);
-        int provinces=0;
+        int n=isConnected.size();
+        vector<int>parent(n);
+        vector<int>rank(n,0);
+
+        for(int i=0;i<n;i++)
+        parent[i]=i;
+        int count=n;
+
         for(int i=0;i<n;i++)
         {
-            if(!visited[i])
-            provinces++;
-
-            dfs(isConnected,i,visited);
+            for(int j=i+1;j<n;j++)
+            {
+                if(isConnected[i][j]==1)
+                {
+                    int x=find(i,parent);
+                    int y=find(j,parent);
+                    if(x!=y)
+                    {
+                        Union(x,y,parent,rank);
+                        count--;
+                    }
+                }
+            }
         }
-        return provinces;
+        return count;
         
     }
 };
