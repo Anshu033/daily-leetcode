@@ -386,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/Anshu033/daily-leetcode/tree/master/0766-toeplitz-matrix) |
 | [0860-lemonade-change](https://github.com/Anshu033/daily-leetcode/tree/master/0860-lemonade-change) |
 | [0867-transpose-matrix](https://github.com/Anshu033/daily-leetcode/tree/master/0867-transpose-matrix) |
+| [0896-monotonic-array](https://github.com/Anshu033/daily-leetcode/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/Anshu033/daily-leetcode/tree/master/0904-fruit-into-baskets) |
 | [0973-k-closest-points-to-origin](https://github.com/Anshu033/daily-leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0980-unique-paths-iii](https://github.com/Anshu033/daily-leetcode/tree/master/0980-unique-paths-iii) |
