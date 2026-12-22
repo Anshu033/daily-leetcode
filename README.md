@@ -335,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/Anshu033/daily-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anshu033/daily-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Anshu033/daily-leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3913-sort-vowels-by-frequency](https://github.com/Anshu033/daily-leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Array
 |  |
 | ------- |
@@ -656,6 +657,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anshu033/daily-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Anshu033/daily-leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anshu033/daily-leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3913-sort-vowels-by-frequency](https://github.com/Anshu033/daily-leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Simulation
 |  |
 | ------- |
@@ -808,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2748-number-of-beautiful-pairs](https://github.com/Anshu033/daily-leetcode/tree/master/2748-number-of-beautiful-pairs) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Anshu033/daily-leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anshu033/daily-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3913-sort-vowels-by-frequency](https://github.com/Anshu033/daily-leetcode/tree/master/3913-sort-vowels-by-frequency) |
 ## Two Pointers
 |  |
 | ------- |
