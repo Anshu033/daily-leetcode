@@ -1,28 +1,21 @@
 class Solution {
 public:
-    int solve(int n,vector<int>&dp)
+    int fib(int n) 
     {
-         // by memoization
+        // by constant space
 
-        // base case
         if(n<=1)
         return n;
 
-        // already calculate
+        int a=0,b=1;
+        int c;
+        for(int i=1;i<n;i++)
+        {
+            c=a+b;
+            a=b;
+            b=c;
 
-        if(dp[n]!=-1)
-        return dp[n];
-
-        // calculate and store
-        dp[n]=solve(n-1,dp)+solve(n-2,dp);
-
-        return dp[n];
-    }
-    int fib(int n) 
-    {
-        vector<int>dp(n+1,-1);
-        return solve(n,dp);
-       
-        
+        }
+        return c;
     }
 };
