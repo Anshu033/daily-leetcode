@@ -399,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Anshu033/daily-leetcode/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/Anshu033/daily-leetcode/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/Anshu033/daily-leetcode/tree/master/0695-max-area-of-island) |
+| [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [0713-subarray-product-less-than-k](https://github.com/Anshu033/daily-leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0729-my-calendar-i](https://github.com/Anshu033/daily-leetcode/tree/master/0729-my-calendar-i) |
 | [0733-flood-fill](https://github.com/Anshu033/daily-leetcode/tree/master/0733-flood-fill) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/Anshu033/daily-leetcode/tree/master/0491-non-decreasing-subsequences) |
 | [0567-permutation-in-string](https://github.com/Anshu033/daily-leetcode/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/Anshu033/daily-leetcode/tree/master/0692-top-k-frequent-words) |
+| [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Anshu033/daily-leetcode/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/Anshu033/daily-leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0904-fruit-into-baskets](https://github.com/Anshu033/daily-leetcode/tree/master/0904-fruit-into-baskets) |
@@ -551,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Anshu033/daily-leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0622-design-circular-queue](https://github.com/Anshu033/daily-leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Anshu033/daily-leetcode/tree/master/0641-design-circular-deque) |
+| [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Anshu033/daily-leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 ## Stack
 |  |
@@ -895,6 +898,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Anshu033/daily-leetcode/tree/master/0187-repeated-dna-sequences) |
+| [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Anshu033/daily-leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Directed Acyclic Graph
 |  |
@@ -981,6 +985,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/Anshu033/daily-leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Anshu033/daily-leetcode/tree/master/0641-design-circular-deque) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anshu033/daily-leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [0729-my-calendar-i](https://github.com/Anshu033/daily-leetcode/tree/master/0729-my-calendar-i) |
 ## Segment Tree
 |  |
