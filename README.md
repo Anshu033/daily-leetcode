@@ -392,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/Anshu033/daily-leetcode/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Anshu033/daily-leetcode/tree/master/0566-reshape-the-matrix) |
 | [0605-can-place-flowers](https://github.com/Anshu033/daily-leetcode/tree/master/0605-can-place-flowers) |
+| [0622-design-circular-queue](https://github.com/Anshu033/daily-leetcode/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/Anshu033/daily-leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0665-non-decreasing-array](https://github.com/Anshu033/daily-leetcode/tree/master/0665-non-decreasing-array) |
 | [0682-baseball-game](https://github.com/Anshu033/daily-leetcode/tree/master/0682-baseball-game) |
@@ -547,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Anshu033/daily-leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Anshu033/daily-leetcode/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0622-design-circular-queue](https://github.com/Anshu033/daily-leetcode/tree/master/0622-design-circular-queue) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Anshu033/daily-leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 ## Stack
 |  |
@@ -974,6 +976,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/Anshu033/daily-leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0622-design-circular-queue](https://github.com/Anshu033/daily-leetcode/tree/master/0622-design-circular-queue) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anshu033/daily-leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0729-my-calendar-i](https://github.com/Anshu033/daily-leetcode/tree/master/0729-my-calendar-i) |
 ## Segment Tree
@@ -1038,4 +1041,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/Anshu033/daily-leetcode/tree/master/1025-divisor-game) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/Anshu033/daily-leetcode/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
