@@ -557,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0641-design-circular-deque](https://github.com/Anshu033/daily-leetcode/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Anshu033/daily-leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/Anshu033/daily-leetcode/tree/master/0707-design-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Anshu033/daily-leetcode/tree/master/1019-next-greater-node-in-linked-list) |
 ## Stack
 |  |
@@ -991,6 +992,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/Anshu033/daily-leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/Anshu033/daily-leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Anshu033/daily-leetcode/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/Anshu033/daily-leetcode/tree/master/0707-design-linked-list) |
 | [0729-my-calendar-i](https://github.com/Anshu033/daily-leetcode/tree/master/0729-my-calendar-i) |
 ## Segment Tree
 |  |
