@@ -2,12 +2,19 @@ class Solution {
 public:
     bool isAdjacentDiffAtMostTwo(string s) 
     {
-        int n=s.size();
-        for(int i=1;i<n;i++)
+        int i=0;
+        int j=1;
+
+        while(j<s.size())
         {
-            if(abs(s[i]-s[i-1])>2)
-            return false;
+            if(abs(s[j]-s[i])>2)
+            {
+                return false;
+            }
+            i++;
+            j++;
         }
         return true;
+        
     }
 };
