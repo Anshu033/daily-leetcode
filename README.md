@@ -349,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anshu033/daily-leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Anshu033/daily-leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3913-sort-vowels-by-frequency](https://github.com/Anshu033/daily-leetcode/tree/master/3913-sort-vowels-by-frequency) |
+| [3931-check-adjacent-digit-differences](https://github.com/Anshu033/daily-leetcode/tree/master/3931-check-adjacent-digit-differences) |
 ## Array
 |  |
 | ------- |
