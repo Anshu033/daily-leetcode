@@ -2,7 +2,7 @@ class Solution {
 public:
     unordered_map<int,int>mp;
     int idx=0;
-    TreeNode*solve(vector<int>preorder,int start,int end)
+    TreeNode*solve(vector<int>&preorder,int start,int end)
     {
         // base
         if(start>end)
